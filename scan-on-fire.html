@@ -28,7 +28,7 @@
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/playfair-700-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-400-latin.woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/css/main.css?v=20261117a">
+<link rel="stylesheet" href="assets/css/main.css?v=20261206d">
 
 <script src="assets/js/shop-data.js?v=20261113c" defer></script>
 <script src="assets/js/main.js?v=20261113c" defer></script>
@@ -97,6 +97,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Standardmäßig aus schwarzer Siebdruckplatte mit gefrästem QR-Code. Auf Wunsch auch in Eichenholz, lackiertem Multiplex oder einem anderen Material deiner Wahl."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es die Karte auch aus massiver Eiche?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Der QR-Code wird in massive Eiche gefräst und schwarz eingefärbt. Das gibt einen hellen Untergrund mit dunklem Code, jede Karte ist durch die Maserung ein Unikat. Den Preis nenne ich nach Stückzahl und Größe vorab verbindlich."
           }
         },
         {
@@ -217,6 +225,30 @@
     </div>
   </section>
 
+  <!-- ------------------------------------------------- Holz + App -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">Zwei Teile, ein Erlebnis</span>
+        <h2>Das Handwerk und die App</h2>
+      </div>
+      <div class="grid grid--2">
+        <div class="offer">
+          <span class="offer__flag">Von WiNKATO</span>
+          <h3>Die Holzkarte</h3>
+          <p style="color:var(--muted);margin-top:.5rem">Gefräst in meiner Werkstatt im Eichsfeld, wahlweise in Siebdruckplatte, Eiche oder lackiertem Multiplex. Der Code ist Teil der Gravur und bleibt lesbar.</p>
+          <a class="btn btn--ghost" style="align-self:flex-start;margin-top:1.25rem" href="kontakt.html?thema=Scan%20on%20Fire%20%2F%20QR-Karten">QR-Karten anfragen</a>
+        </div>
+        <div class="offer">
+          <span class="offer__flag">Von Scan on Fire</span>
+          <h3>Der Live-Feed</h3>
+          <p style="color:var(--muted);margin-top:.5rem">Privater Bereich für eure Feier: Fotos und Videos, Songwünsche, Chat und Gästeverwaltung. Ohne App-Download und ohne Login für die Gäste.</p>
+          <a class="btn btn--ghost" style="align-self:flex-start;margin-top:1.25rem" href="https://scanonfire.de" rel="noopener" target="_blank">scanonfire.de ansehen ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- --------------------------------------------------------- Für Gäste -->
   <section class="section section--sand">
     <div class="container split">
@@ -307,11 +339,40 @@
           <h3 style="margin-bottom:.75rem">Materialien</h3>
           <ul class="card__spec" style="border-top:none;padding-top:0">
             <li>Siebdruckplatte, schwarz (Standard)</li>
-            <li>Eichenholz massiv</li>
+            <li>Eichenholz massiv, <a href="#eiche">schwarz graviert</a></li>
             <li>Lackiertes Multiplex</li>
             <li>Anderes Material auf Anfrage</li>
           </ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ------------------------------------------------------ Eiche massiv -->
+  <section class="section" id="eiche">
+    <div class="container split">
+      <div class="media eiche-entwurf">
+        <img src="assets/img/eiche-karte-entwurf.svg" width="360" height="460" loading="lazy" decoding="async"
+             alt="Entwurf einer Scan-on-Fire-Karte aus massiver Eiche mit schwarz graviertem QR-Code">
+        <p class="eiche-entwurf__note">Entwurf – Fotos der gefrästen Karte folgen</p>
+      </div>
+      <div>
+        <span class="eyebrow">Variante</span>
+        <h2>Die Karte aus massiver Eiche</h2>
+        <p class="lead">
+          Der QR-Code wird in die Eiche gefräst und schwarz eingefärbt: dunkler Code auf hellem Holz,
+          gut lesbar und lange haltbar.
+        </p>
+        <ul class="hero__usp" style="flex-direction:column;align-items:flex-start;gap:.7rem;margin-top:1.5rem">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Massive Eiche, kein Furnier</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> QR-Code schwarz graviert, kein Aufdruck</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Jede Karte ein Unikat durch die Maserung</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Mit deinem Schriftzug oder Namen möglich</li>
+        </ul>
+        <div class="hero__actions" style="margin-top:1.5rem">
+          <a class="btn btn--primary" href="kontakt.html?thema=Scan%20on%20Fire%20%2F%20QR-Karten">Eichen-Karte anfragen</a>
+        </div>
+        <p style="margin-top:1rem;font-size:.92rem;color:var(--muted)">Preis nach Stückzahl und Größe, den nenne ich dir vorab verbindlich.</p>
       </div>
     </div>
   </section>
@@ -381,6 +442,15 @@
         </details>
 
         <details>
+          <summary>Gibt es die Karte auch aus massiver Eiche?</summary>
+          <div>
+            Ja. Der QR-Code wird in massive Eiche gefräst und schwarz eingefärbt. Das gibt einen
+            hellen Untergrund mit dunklem Code, jede Karte ist durch die Maserung ein Unikat. Den
+            Preis nenne ich dir nach Stückzahl und Größe vorab verbindlich.
+          </div>
+        </details>
+
+        <details>
           <summary>Was kostet eine QR-Karte?</summary>
           <div>
             Ab 99&nbsp;€ pro Veranstaltung, abhängig von Stückzahl und Material. Die
@@ -388,6 +458,13 @@
           </div>
         </details>
       </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-block:0 clamp(2rem,1.5rem+2vw,3rem)">
+    <div class="container container--narrow" style="text-align:center">
+      <p style="color:var(--muted);margin-bottom:.75rem">Neugierig, wie das bei einer Hochzeit funktioniert? <a href="hochzeitsfotos-qr-code-karte.html">Zum Ratgeber: Hochzeitsfotos der Gäste sammeln</a></p>
+      <p style="color:var(--muted)">Scan on Fire ist eines von mehreren Spezialprojekten. <a href="index.html#spezialprojekte">Mehr zu Sonderanfertigungen bei WiNKATO</a></p>
     </div>
   </section>
 
@@ -424,6 +501,7 @@
           <li><a href="eichsfeld-unikate.html">Eichsfeld-Unikate</a></li>
           <li><a href="geschenke.html">Geschenke mit Gravur</a></li>
           <li><a href="scan-on-fire.html">Scan on Fire</a></li>
+          <li><a href="hochzeitsfotos-qr-code-karte.html">Ratgeber Hochzeitsfotos</a></li>
         </ul>
       </div>
       <div>
